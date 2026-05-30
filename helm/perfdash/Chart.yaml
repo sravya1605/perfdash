@@ -1,0 +1,15 @@
+apiVersion: v2
+name: perfdash
+description: GPU Benchmark Results Dashboard — Streamlit app for PerfLab-style performance test visualization
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+keywords:
+  - gpu
+  - benchmark
+  - dashboard
+  - streamlit
+  - performance
+maintainers:
+  - name: sravya1605
+    url: https://github.com/sravya1605
